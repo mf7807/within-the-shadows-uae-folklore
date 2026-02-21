@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Within the Shadows — UAE Folklore & Legends</title>
+
+  <!-- Google Fonts for headings and body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- External CSS file for styling -->
+  <link rel="stylesheet" type="text/css" href="assets/CSS/style.css">
+
+  <!-- Favicon icons for different devices -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/media/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/media/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/media/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="assets/media/favicon_io/site.webmanifest">
+
+</head>
+
+<body>
+
+  <!-- Background audio for immersive experience -->
+  <audio id="bgAudio" autoplay loop muted>
+    <source src="assets/media/background.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button id="audioToggle" class="audio-btn">&#128263;</button>
+
+  <!-- Header section containing logo and navigation menu -->
+  <header class="nav-header">
+    <div class="nav-container">
+      <!-- Logo linking back to homepage -->
+      <a href="index.html" class="logo">
+        <img src="assets/media/logo1.png" alt="Within the Shadows">
+      </a>
+
+      <!-- Desktop navigation links -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="page2.html">Haunted Places</a>
+        <a href="page3.html">Legends & Myths</a>
+        <a href="page4.html">Share Your Story</a>
+        <a href="references.html">Reference</a>
+      </nav>
+
+      <!-- Mobile menu toggle button -->
+      <button class="nav-toggle">&#9776;</button>
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="page2.html">Haunted Places</a>
+      <a href="page3.html">Legends & Myths</a>
+      <a href="page4.html">Share Your Story</a>
+      <a href="references.html">Reference</a>
+    </div>
+  </header>
+
+  <!-- Hero section with main heading, subheading, and call-to-action button -->
+  <section class="page3-hero">
+    <video class="legend-hero-video" autoplay muted loop playsinline preload="auto">
+        <source src="assets/media/legends_video.mp4" type="video/mp4">
+        <source src="assets/media/legends_video.webm" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="legend-hero-text">
+      <h1>Tales Beyond Time</h1>
+      <span class="fade-line"></span>
+      <h2>Kharoufa echoes the old word <b>Khorafa</b>, a fable whispered across the pre-oil Emirates. <br/>These tales, once traded by fishermen and pearl divers, still shadow the land with mystery and memory.</h2>
+    </div>
+    <a href="#intro-section" class="scroll-down">
+      <span class="arrow"></span>
+    </a>
+  </section>
+
+  <!-- Legends Cards Section showcasing different legends -->
+  <section class="legend-section-three" id="intro-section"> 
+    <div class="legend-section-container"> 
+      <h2 class="legend-section-title">Legends Await</h2>
+      <div class="legend-cards-grid">
+        <!-- Story card 1: Umm Al Duwais -->
+        <div class="legend-story-card"> 
+          <div class="legend-card-bg"> 
+            <img src="assets/media/umm_al_duwais_card.png" alt="Umm Al Duwais"> 
+          </div>
+          <div class="legend-card-gradient"></div>
+          <div class="legend-card-text">
+            <h3>Um Al Duwais</h3>
+            <p>Beware the desert’s lonely nights.</p>
+            <a href="#tab1" class="button">Read More</a>
+          </div>
+        </div>
+        
+        <!-- Story card 2: Bu Darya -->
+        <div class="legend-story-card">
+          <div class="legend-card-bg">
+            <img src="assets/media/bu_darya_card.png" alt="Bu Darya">
+          </div>
+          <div class="legend-card-gradient"></div>
+          <div class="legend-card-text">
+            <h3>Bu Darya</h3>
+            <p>The sea holds more than waves.</p>
+            <a href="#tab2" class="button">Read More</a>
+          </div>
+        </div>
+        
+        <!-- Story card 3: Jinn Tales -->
+        <div class="legend-story-card">
+          <div class="legend-card-bg">
+            <img src="assets/media/jinn_tales.jpg" alt="Jinn Tales">
+          </div>
+          <div class="legend-card-gradient"></div>
+          <div class="legend-card-text">
+            <h3>Jinn Tales</h3>
+            <p>Unseen guardians or tricksters?</p>
+            <a href="#tab3" class="button">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legends Tabs Section: Displays detailed content for each legend -->
+  <section class="legends-tabs-section">
+    <div class="legend-tabs">
+      <div class="legend-tab active" data-tab="tab1">Umm Al Duwais</div>
+      <div class="legend-tab" data-tab="tab2">Bu Darya</div>
+      <div class="legend-tab" data-tab="tab3">Jinn Tales</div>
+      <div class="legend-tabs-indicator"></div>
+    </div>
+
+    <!-- Main content: Split Layout for each tab -->
+    <div class="legend-grid">
+      <!-- Tab 1: Umm Al Duwais -->
+      <div class="legend-tab-content active" id="tab1">
+        <div class="legend-split">
+          <div class="legend-image">
+            <img src="assets/media/umm_al_duwais.png" alt="Um Al Duwais Symbol">
+          </div>
+          <div class="legend-text">
+            <h2>Umm Al Duwais</h2>
+            <p class="legend-quote">“Beware the desert’s lonely nights.”</p>
+            <h3>History</h3>
+            <p>Umm Al Duwais is a desert spirit, often described as a beautiful creature with flowing hair who lures travelers in the Liwa Desert. Folklore warns that encountering her alone can be dangerous.</p>
+            <h3>Origin</h3>
+            <p>Stories of Umm Al Duwais originated from Liwa Desert tribes and were passed down orally for generations, reflecting the harsh desert environment and the risks of isolation.</p>
+            <h3>Behavior</h3>
+            <p>She is known to appear near lone travelers, sometimes enchanting them, sometimes as a protective figure depending on the story version.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Bu Darya -->
+      <div class="legend-tab-content" id="tab2">
+        <div class="legend-split">
+          <div class="legend-image">
+            <img src="assets/media/bu_darya.png" alt="Bu Darya Symbol">
+          </div>
+          <div class="legend-text">
+            <h2>Bu Darya</h2>
+            <p class="legend-quote">“The sea holds more than waves.”</p>
+            <h3>History</h3>
+            <p>Bu Darya is a mythical sea creature feared and revered by coastal communities. Tales describe it as a guardian of the deep waters, appearing during storms or near fishermen.</p>
+            <h3>Origin</h3>
+            <p>Originating from the UAE’s coastal folklore, Bu Darya legends were told by fishermen to explain sudden disappearances at sea.</p>
+            <h3>Behavior</h3>
+            <p>Sometimes protective, guiding sailors to safety; other times seen as a vengeful spirit, pulling people into the depths.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Jinn Tales -->
+      <div class="legend-tab-content" id="tab3">
+        <div class="legend-split">
+          <div class="legend-image">
+            <img src="assets/media/jinn.png" alt="Jinn Tales Symbol">
+          </div>
+          <div class="legend-text">
+            <h2>Jinn Tales</h2>
+            <p class="legend-quote">“Unseen guardians or tricksters?”</p>
+            <h3>History</h3>
+            <p>Jinn are supernatural beings in Arabian folklore, often invisible but capable of interacting with humans. They have been central to countless local tales of caution, luck, or mystery.</p>
+            <h3>Origin</h3>
+            <p>Stories about jinn have been passed down through generations, originating from Bedouin oral traditions and later recorded in folklore manuscripts.</p>
+            <h3>Behavior</h3>
+            <p>Jinn are known to be unpredictable: some protect humans or grant favors, while others mislead or scare them, embodying both benevolent and malevolent traits.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer section with copyright -->
+  <footer>
+    © 2025 Within the Shadows — UAE Folklore & Legends.
+  </footer>
+
+  <!-- JavaScript functionality -->
+  <script>
+    // Set background audio volume
+    const audio = document.getElementById('bgAudio');
+    audio.volume = 0.007; 
+
+    // Background audio toggle
+    const audioBtn = document.getElementById("audioToggle");
+    audioBtn.addEventListener("click", () => {
+    if (audio.muted) {
+    	audio.muted = false;
+    	audioBtn.innerHTML = "&#128266;";
+    } else {
+    	audio.muted = true;
+    	audioBtn.innerHTML = "&#128263;";
+    }
+    });
+
+    const toggle = document.querySelector('.nav-toggle');
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    toggle.addEventListener("click", () => {
+      mobileMenu.classList.toggle("active");
+    });
+
+    const tabs = document.querySelectorAll('.legend-tab');
+    const indicator = document.querySelector('.legend-tabs-indicator');
+    const contents = document.querySelectorAll('.legend-tab-content');
+
+    // Initial position for indicator
+    if (tabs.length > 0 && indicator) {
+      const activeTab = document.querySelector('.legend-tab.active');
+      if (activeTab) {
+        const activeIndex = Array.from(tabs).indexOf(activeTab);
+        indicator.style.left = `${activeIndex * (100 / tabs.length)}%`;
+      }
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => {
+        // Remove active from all tabs and add to clicked tab
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        // Hide all contents and show the one corresponding to the clicked tab
+        contents.forEach(c => c.style.display = "none");
+        const targetContentId = tab.dataset.tab;
+        document.getElementById(targetContentId).style.display = "block";
+
+        // Move indicator bar
+        indicator.style.left = `${index * (100 / tabs.length)}%`;
+      });
+    });
+
+    // Smooth scroll to tab content when "Read More" button is clicked
+    document.querySelectorAll('.legend-story-card .button').forEach(button => {
+      button.addEventListener('click', function(e) {
+        e.preventDefault();
+        // Get the target tab from the button's href (e.g., #tab1)
+        const targetTabId = this.getAttribute('href').substring(1); // Remove '#'
+        
+        // Find the corresponding tab button and trigger a click
+        tabs.forEach((tab, index) => {
+          if (tab.dataset.tab === targetTabId) {
+            tab.click(); // Simulate a click on the tab
+          }
+        });
+
+        // Scroll to the tab section
+        const tabSection = document.querySelector('.legends-tabs-section');
+        if (tabSection) {
+          tabSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Scroll animations
+    document.addEventListener("DOMContentLoaded", () => {
+      const elements = document.querySelectorAll('.split-text, .split-img, .bg-text, .legend-section-container');
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate");
+            observer.unobserve(entry.target); // Stop observing once animated
+          }
+        });
+      }, { threshold: 0.3 });
+
+      elements.forEach(el => observer.observe(el));
+    });
+  </script>
+
+</body>
+</html>

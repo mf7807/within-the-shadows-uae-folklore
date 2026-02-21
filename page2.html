@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Within the Shadows — UAE Folklore & Legends</title>
+
+  <!-- Google Fonts for headings and body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- External CSS for styling the page -->
+  <link rel="stylesheet" type="text/css" href="assets/CSS/style.css">
+
+  <!-- Favicon icons for multiple devices -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/media/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/media/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/media/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="assets/media/favicon_io/site.webmanifest">
+</head>
+
+<body>
+
+  <!-- Background audio for immersive experience -->
+  <audio id="bgAudio" autoplay loop muted>
+    <source src="assets/media/background.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button id="audioToggle" class="audio-btn">&#128263;</button>
+
+  <!-- Header section with logo and navigation menu -->
+  <header class="nav-header">
+    <div class="nav-container">
+      <!-- Logo linking to homepage -->
+      <a href="index.html" class="logo">
+        <img src="assets/media/logo1.png" alt="Within the Shadows">
+      </a>
+
+      <!-- Desktop navigation links -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="page2.html">Haunted Places</a>
+        <a href="page3.html">Legends & Myths</a>
+        <a href="page4.html">Share Your Story</a>
+        <a href="references.html">Reference</a>
+      </nav>
+
+      <!-- Mobile menu toggle button -->
+      <button class="nav-toggle">&#9776;</button>
+    </div>
+
+    <!-- Mobile dropdown menu for smaller screens -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="page2.html">Haunted Places</a>
+      <a href="page3.html">Legends & Myths</a>
+      <a href="page4.html">Share Your Story</a>
+      <a href="references.html">Reference</a>
+    </div>
+  </header>
+
+  <!-- Hero section with background video and main titles -->
+  <section id="jazirat" class="hero">
+    <!-- Background video for immersive experience -->
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="assets/media/2-Haunted UAE Whispers.mp4" type="video/mp4">
+      <source src="assets/media/2-Haunted UAE Whispers.webm" type="video/webm">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Hero text content -->
+    <div class="hero-content">
+      <h1>Echoes of the Past</h1>
+      <span class="fade-line"></span>
+      <h2>The Abandoned Ghost Towns</h2>
+    </div>
+
+    <!-- Scroll down button linking to next section -->
+    <a href="#jazirat-section" class="scroll-down">
+      <span class="arrow"></span>
+    </a>
+  </section>
+
+  <!-- Al Jazirat — image section highlighting the village -->
+  <section id="jazirat-section" class="hero" style="background-image: url('assets/media/jazirat.png');">
+    <h1>Al Jazirat Al Hamra</h1>
+    <h2>The Abandoned Ghost Town of Ras Al Khaimah</h2>
+    <span class="fade-line"></span>
+    <!-- Button linking to the story section -->
+    <button onclick="window.location.href='#jazirat-story'">Explore the Village</button>
+  </section>
+
+  <!-- Al Jazirat story section describing the ghost town -->
+  <section class="section-three" id="jazirat-story">
+    <div class="section-container animate">
+      <h2 class="section-title">A Village Frozen in Time</h2>
+      <p class="section-subtitle">A place where silence watches you. A place that never truly sleeps.</p>
+
+      <p>
+        In the silent, forgotten Ghost Town of Ras Al Khaimah, the bronze, rusty-coloured coating 
+        over Al Jazirat Al Hamra clings to every abandoned wall like the final breath of a once-living 
+        pearl-fishing village.
+      </p>
+      <p>
+        Houses, schools, a mosque, and marketplaces stand as hollow shells — their dark doorways 
+        staring back like empty eyes.
+      </p>
+      <p>
+        Once home to over 4,000 residents, the town suddenly faded, swallowed by time. 
+        Now only shadows remain — watching, waiting, remembering what the world forgot.
+      </p>
+    </div>
+  </section>
+
+  <!-- History split section: text and accompanying image -->
+  <section class="split-section">
+    <!-- History text with bullet points -->
+    <div class="split-text animate">
+      <h2>History and Mystery</h2>
+      <ul class="custom-bullets">
+        <li>Founded as a pearl-fishing village</li>
+        <li>More than 4,000 residents at its peak</li>
+        <li>Abandoned in the early 20th century</li>
+        <li>Stories of sudden migration</li>
+        <li>Architecture preserved in time</li>
+      </ul>
+    </div>
+
+    <!-- Image showing ruins of Al Jazirat -->
+    <div class="split-img animate">
+      <img src="assets/media/ruins.png" alt="Al Jazirat Al Hamra ruins">
+    </div>
+  </section>
+
+  <!-- Legends section with background image -->
+  <section class="bg-image-section">
+    <div class="bg-text animate">
+      <h2>Legends of the Ghost Town</h2>
+      <p>
+        Locals claim the spirits of past residents linger here. 
+        The wind whispers forgotten stories, and every building holds secrets the desert refuses to bury.
+      </p>
+    </div>
+  </section>
+
+  <!-- Al Qasimi Palace hero section -->
+  <section id="qasimi" class="hero" style="background-image: url('assets/media/palace.png');">
+    <h1>Al Qasimi Palace</h1>
+    <h2>The Forbidden Palace of Ras Al Khaimah</h2>
+    <span class="fade-line"></span>
+  </section>
+
+  <!-- Al Qasimi Palace story section -->
+  <section class="section-three">
+    <div class="section-container animate">
+      <h2 class="section-title">The Palace of Shadows</h2>
+      <p class="section-subtitle">A grand structure abandoned after a single night — and whispered about ever since.</p>
+
+      <p>
+        Since 1985, atop a lonely hill in Ras Al Khaimah, a palace has stood shrouded in shadow
+        and whispers. Built for the family of Sheikh Abdulaziz bin Humaid Al Qasimi, it was abandoned 
+        after a single night, with claims of terrifying supernatural encounters.
+      </p>
+
+      <p>
+        Visitors report shadows moving on their own, cold presences watching from corners, and faint cries
+        echoing through the halls. Some say children's faces appear in broken stained-glass windows.
+      </p>
+
+      <p>
+        The palace spans four floors and 35 rooms, decorated with marble and crystal chandeliers. 
+        Beneath the beauty lies a sinister aura no renovation can erase.
+      </p>
+
+      <p>
+        <strong>Al Qasr Al Ghamedh is more than a palace; it is a trap for the curious.</strong>
+        Many claim the footsteps inside do not belong to the living.
+      </p>
+    </div>
+  </section>
+
+  <!-- Supernatural split section with text and image -->
+  <section class="split-section">
+    <div class="split-text animate">
+      <h2>Tales of the Supernatural</h2>
+      <ul class="custom-bullets">
+        <li>Unexplained children's laughter heard in empty halls.</li>
+        <li>Shadows moving across corridors on their own.</li>
+        <li>Faces seen staring from the palace windows.</li>
+        <li>A worker fled after hearing a loud crash while alone.</li>
+        <li>The palace attracts thrill-seekers and paranormal hunters.</li>
+      </ul>
+    </div>
+
+    <!-- Image showing alleged ghosts in the palace -->
+    <div class="split-img animate">
+      <img src="assets/media/ghosts.jpg" alt="Al Qasimi Palace ghosts">
+    </div>
+  </section>
+
+  <!-- Footer with copyright -->
+  <footer>
+    © 2025 Within the Shadows — UAE Folklore & Legends.
+  </footer>
+
+  <!-- JavaScript for mobile menu toggle -->
+  <script>
+    // Set background audio volume
+    const audio = document.getElementById('bgAudio');
+    audio.volume = 0.007; 
+
+    // Background audio toggle
+    const audioBtn = document.getElementById("audioToggle");
+    audioBtn.addEventListener("click", () => {
+    if (audio.muted) {
+    	audio.muted = false;
+    	audioBtn.innerHTML = "&#128266;";
+    } else {
+    	audio.muted = true;
+    	audioBtn.innerHTML = "&#128263;";
+    }
+    });
+
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById("mobileMenu");
+
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
