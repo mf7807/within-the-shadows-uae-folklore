@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Within the Shadows — UAE Folklore & Legends</title>
+
+  <!-- Google Fonts for headings and body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Main CSS file -->
+  <link rel="stylesheet" type="text/css" href="assets/CSS/style.css">
+
+  <!-- Favicon icons for different devices -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/media/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/media/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/media/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="assets/media/favicon_io/site.webmanifest">
+</head>
+
+<body>
+
+  <!-- Background audio for immersive experience -->
+  <audio id="bgAudio" autoplay loop muted>
+    <source src="assets/media/background.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button id="audioToggle" class="audio-btn">&#128263;</button>
+
+<!-- =============================== -->
+<!-- NAVIGATION HEADER -->
+<!-- =============================== -->
+<header class="nav-header">
+    <div class="nav-container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="assets/media/logo1.png" alt="Within the Shadows">
+        </a>
+
+        <!-- Desktop navigation links -->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="page2.html">Haunted Places</a>
+            <a href="page3.html">Legends & Myths</a>
+            <a href="page4.html">Share Your Story</a>
+            <a href="references.html">Reference</a>
+        </nav>
+
+        <!-- Mobile menu toggle button -->
+        <button class="nav-toggle">&#9776;</button>
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="page2.html">Haunted Places</a>
+        <a href="page3.html">Legends & Myths</a>
+        <a href="page4.html">Share Your Story</a>
+        <a href="references.html">Reference</a>
+    </div>
+</header>
+
+<!-- =============================== -->
+<!-- HERO / PAGE INTRO SECTION -->
+<!-- =============================== -->
+<section class="forms-hero">
+  <h1>Whisper Your Secrets</h1>
+  <span class="fade-line"></span>
+  <h2>Got a shadow to share? The archive listens carefully.</h2>
+</section>
+
+<!-- =============================== -->
+<!-- CONTACT / SUBMISSION FORM -->
+<!-- =============================== -->
+<div class="contact-card">
+  <h2>Contact Us</h2>
+  <p class="subtitle">We will get back to you as soon as the wind returns your message.</p>
+
+  <form class="contact-form" action="send_mail.php" method="POST">
+    <!-- First & Last Name -->
+    <div class="form-row">
+      <div>
+        <label>First Name</label>
+        <input type="text" name="first_name" required placeholder="John">
+      </div>
+      <div>
+        <label>Last Name</label>
+        <input type="text" name="last_name" required placeholder="Doe">
+      </div>
+    </div>
+
+    <!-- Email Address -->
+    <div>
+      <label>Email Address</label>
+      <input type="email" name="email" required>
+    </div>
+
+    <!-- Phone Number with Country Code -->
+    <div>
+      <label>Phone Number</label>
+      <div style="display:flex; gap:0.5rem;">
+        <select name="country_code" required>
+          <option value="">Code</option>
+          <option value="+1">🇺🇸 +1</option>
+          <option value="+44">🇬🇧 +44</option>
+          <option value="+971">🇦🇪 +971</option>
+        </select>
+        <input type="tel" name="phone" required pattern="[0-9]{7,15}">
+      </div>
+    </div>
+
+    <!-- Message / Legend -->
+    <div>
+      <label>Your Message / Legend</label>
+      <textarea name="message" rows="6" required></textarea>
+    </div>
+
+    <!-- Submit button -->
+    <div style="text-align: center;">
+      <button type="submit" class="send-btn">Send to the Shadows</button>
+      <p class="bottom-note">The Keepers value your privacy.</p>
+    </div>
+  </form>
+</div>
+
+<!-- =============================== -->
+<!-- FOOTER -->
+<!-- =============================== -->
+<footer>
+  © 2025 Within the Shadows — UAE Folklore & Legends.
+</footer>
+
+<!-- =============================== -->
+<!-- MOBILE MENU SCRIPT -->
+<!-- =============================== -->
+<script>
+    // Set background audio volume
+    const audio = document.getElementById('bgAudio');
+    audio.volume = 0.007; 
+
+    // Background audio toggle
+    const audioBtn = document.getElementById("audioToggle");
+    audioBtn.addEventListener("click", () => {
+    if (audio.muted) {
+    	audio.muted = false;
+    	audioBtn.innerHTML = "&#128266;";
+    } else {
+    	audio.muted = true;
+    	audioBtn.innerHTML = "&#128263;";
+    }
+    });
+
+const toggle = document.querySelector('.nav-toggle');
+const menu = document.getElementById("mobileMenu");
+
+// Toggle mobile menu on click
+toggle.addEventListener("click", () => {
+    menu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

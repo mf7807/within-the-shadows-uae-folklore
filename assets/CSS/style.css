@@ -1,0 +1,1400 @@
+/* -----------------------------------------
+   ROOT VARIABLES
+-----------------------------------------*/
+
+/* Global root variables for colors and fonts */
+:root {
+  /* Colors */
+  --bg: #0a0a0a;
+  --text: #eaeaea;
+  --secondary: #b5b5b5;
+  --accent-red: #e63d3e;
+  --gold: #d4af37;
+  --bright-gold: #ffd700;
+  --peach: #d1b28c;
+  --silver: #d8d8d8;
+  --dark-overlay: rgba(0, 0, 0, 0.55);
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --nav-darkness: rgba(0, 0, 0, 0.75);
+
+  /* Fonts */
+  --font-main: 'Cormorant Garamond', serif;
+  --font-display: 'Playfair Display', serif;
+  --font-nav: "IM Fell English", serif;
+  --font-logo: "Cinzel", serif;
+  --font-sans: 'Roboto', sans-serif;
+}
+
+/* Reset all margins and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set scroll behavior */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* Main body styling */
+body {
+  background-color: var(--bg);
+  font-family: var(--font-main);
+  color: var(--text);
+  overflow-x: hidden;
+  letter-spacing: 0.05em;
+}
+
+/* -----------------------------------------
+   NAV BAR
+-----------------------------------------*/
+
+/* Navigation header container */
+.nav-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 1.1rem 0;
+  z-index: 100;
+  background: linear-gradient(to bottom, var(--nav-darkness), rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0));
+  backdrop-filter: blur(3px);
+}
+
+/* Inner navigation wrapper */
+.nav-container {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Navigation logo text style */
+.nav-logo {
+  font-family: var(--font-logo);
+  font-size: 1.5rem;
+  color: var(--text);
+  letter-spacing: 1px;
+}
+
+/* Navigation logo image sizing */
+.logo img {
+  height: 6.5rem;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  padding-left: 2rem;
+}
+
+/* Desktop navigation links wrapper */
+.nav-links {
+  display: flex;
+  gap: 2.2rem;
+}
+
+/* Individual navigation link styling */
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-nav);
+  font-size: 1.15rem;
+  position: relative;
+  transition: color 0.5s ease, text-shadow 0.5s ease;
+  text-align: center;
+}
+
+/* Hover effect for navigation links */
+.nav-links a:hover {
+  color: var(--accent-red);
+  text-shadow: 0 0 6px rgba(230, 61, 62, 0.9), 0 0 14px rgba(230, 61, 62, 0.39);
+}
+
+/* Hamburger menu button for mobile */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--text);
+  cursor: pointer;
+}
+
+/* Mobile dropdown menu container */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: #111;
+  padding: 1rem 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Mobile menu link styling */
+.mobile-menu a {
+  padding: 0.8rem 0;
+  color: var(--text);
+  text-decoration: none;
+  font-family: var(--font-nav);
+  border-bottom: 1px solid var(--glass-bg);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Hover effect for mobile links */
+.mobile-menu a:hover {
+  color: var(--accent-red);
+  text-shadow: 0 0 6px rgba(230, 61, 62, 0.8);
+}
+
+/* -----------------------------------------
+   RESPONSIVE MEDIA QUERIES
+-----------------------------------------*/
+
+/* Responsive adjustments for mobile devices */
+@media (max-width: 480px) {
+  .nav-logo { font-size: 1.2rem; }
+  .logo img { height: 5rem; padding-left: 1rem; }
+  .nav-links a { font-size: 1rem; }
+  .nav-toggle { font-size: 1.8rem; }
+  .mobile-menu { padding: 0.8rem 1rem; }
+  .mobile-menu a { font-size: 1rem; padding: 0.6rem 0; }
+}
+
+/* Responsive adjustments for tablet devices */
+@media (min-width: 481px) and (max-width: 1024px) {
+  .nav-logo { font-size: 1.35rem; }
+  .logo img { height: 6rem; padding-left: 1.5rem; }
+  .nav-links a { font-size: 1.05rem; }
+  .nav-toggle { font-size: 2rem; }
+  .mobile-menu { padding: 1rem 1.5rem; }
+  .mobile-menu a { font-size: 1.05rem; padding: 0.7rem 0; }
+}
+
+/* Responsive adjustments for desktop devices */
+@media (min-width: 1025px) {
+  .nav-logo { font-size: 1.5rem; }
+  .logo img { height: 6.5rem; padding-left: 2rem; }
+  .nav-links a { font-size: 1.15rem; }
+}
+
+/* Toggle functionality for mobile menu */
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .nav-toggle { display: block; }
+  .mobile-menu.active { display: flex; }
+}
+
+/* -----------------------------------------
+   AUDIO TOGGLE
+-----------------------------------------*/
+
+/* Floating audio control button */
+.audio-btn {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 20;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 10px 10px;
+  font-size: 0.9rem;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 50%;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: 0.3s ease;
+}
+
+/* Hover state for audio button */
+.audio-btn:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+/* -----------------------------------------
+   PAGE 1 - HOME PAGE
+-----------------------------------------*/
+
+/* Hero section container */
+.hero {
+  height: 100vh;
+  background-image: url('../media/desert1.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  padding-top: 6.3rem; 
+  padding-bottom: 2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* Scroll down indicator position */
+.hero .scroll-down {
+  position: absolute;
+  bottom: 4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: pointer;
+  text-decoration: none;
+  z-index:10;
+  align-self: center;
+}
+
+/* Scroll down arrow styling */
+.hero .scroll-down .arrow {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-left: 3px solid #fff;
+  border-bottom: 3px solid #fff;
+  transform: rotate(-45deg);
+}
+
+/* Background video styling */
+.hero .bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  filter: brightness(60%);
+}
+
+/* Dark overlay for hero section */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--dark-overlay);
+  z-index: 1;
+}
+
+/* Ensure hero text sits above overlay */
+.hero h1, .hero h2, .hero button {
+  position: relative;
+  z-index: 2;
+}
+
+/* Keyframes for slow fade-in */
+@keyframes fadeInSlow {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Keyframes for soft red glow */
+@keyframes softGlow {
+  0% { text-shadow: none; }
+  100% { text-shadow: 0px 0px 8px rgba(230,61,62,0.48), 0px 0px 16px rgba(230,61,62,0.30); }
+}
+
+/* Wrapper for hero text content */
+.hero .hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+}
+
+/* Main hero heading */
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  opacity: 0;
+  animation: fadeInSlow 2s ease forwards, softGlow 2s ease forwards 2s;
+}
+
+/* Hero subheading */
+.hero h2 {
+  font-family: var(--font-main);
+  margin-top: 1rem;
+  margin-bottom: 0.7rem;
+  font-size: 1.5rem;
+  color: var(--secondary);
+  opacity: 0;
+  animation: fadeInSlow 2s ease forwards 1.2s;
+}
+
+/* Animated horizontal line */
+.fade-line {
+  display: block;
+  margin: 1rem auto 0;
+  width: 120px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.65), transparent);
+  opacity: 0;
+  animation: fadeInLine 2.5s ease forwards 2.2s;
+}
+
+/* Animation for horizontal line expansion */
+@keyframes fadeInLine {
+  from { opacity: 0; width: 40px; }
+  to   { opacity: 1; width: 120px; }
+}
+
+/* Hero call-to-action button */
+.hero button {
+  margin-top: 2rem;
+  background: var(--peach);
+  color: var(--bg);
+  border: none;
+  padding: 0.9rem 1.8rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+  opacity: 0;
+  animation: fadeInSlow 2s ease forwards 2.5s;
+  outline-color: var(--peach);
+  outline-width: 1px;
+  outline-style: solid;
+  outline-offset: 4px;
+}
+
+/* Hover state for hero button */
+.hero button:hover {
+  background: var(--accent-red);
+  color: var(--text);
+  box-shadow: 0 0 10px var(--accent-red);
+}
+
+/* Section three container styling */
+.section-three {
+  padding: 5rem 0;
+  background-color: rgba(20,20,20,0.8);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+/* Inner container for scroll animations */
+.section-container {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1350px;
+  padding: 0 2rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1.2s ease-out;
+}
+
+/* Active state for animation */
+.section-container.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Main section title styling */
+.section-title {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+/* Section subtitle styling */
+.section-subtitle {
+  font-family: var(--font-main);
+  text-align: center;
+  color: rgba(234,234,234,0.65);
+  max-width: 650px;
+  margin: 0 auto 3rem;
+  font-size: 1.4rem;
+}
+
+/* Grid layout for story cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Individual card styling */
+.story-card {
+  position: relative;
+  height: 25rem;
+  overflow: hidden;
+  border: 1px solid rgba(234,234,234,0.1);
+  border-radius: 14px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.15);
+}
+
+/* Hover effect for story cards */
+.story-card:hover {
+  box-shadow: 0 10px 22px rgba(230,61,62,0.3);
+  transform: translateY(-4px);
+}
+
+/* Card background container */
+.card-bg { 
+  position:absolute; 
+  inset:0; 
+}
+
+/* Card background image styling */
+.card-bg img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter: brightness(1.05) grayscale(10%);
+  transition: transform 0.7s ease-out, filter 0.7s ease-out;
+}
+
+/* Image zoom on card hover */
+.story-card:hover img {
+  transform: scale(1.08);
+  filter: brightness(1) grayscale(0%);
+}
+
+/* Gradient overlay for cards */
+.card-gradient {
+  position:absolute;
+  inset:0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.35), rgba(20,20,20,0.5), #0a0a0a);
+  transition: background 0.7s ease-out;
+  z-index:10;
+}
+
+/* Lighten gradient on hover */
+.story-card:hover .card-gradient {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(20,20,20,0.3), #0a0a0a);
+}
+
+/* Text container within cards */
+.card-text {
+  position: absolute;
+  bottom:0;
+  width:100%;
+  padding:1.5rem;
+  z-index:20;
+  color: var(--text);
+  font-family: var(--font-main);
+}
+
+/* Generic button class styling */
+.button {
+  font-family: 'Arial', sans-serif;
+  letter-spacing : 0em;
+  display: inline-block; 
+  margin-top:1.5rem;
+  background: var(--peach);
+  color: var(--bg);
+  border:none;
+  padding:0.9rem 1rem;
+  font-size:1rem;
+  font-weight:500;
+  border-radius:4px;
+  transition:0.5s;
+  outline-color: var(--peach);
+  outline-width: 1px;
+  outline-style: solid;
+  outline-offset: 4px;
+  text-decoration: none; 
+  cursor: pointer;
+  z-index:2;
+}
+
+/* Utility width class */
+.width{
+   width: 30%;
+}
+
+/* Button hover effects */
+.button:hover {
+  background: var(--accent-red);
+  color: var(--text);
+  box-shadow: 0 0 12px var(--accent-red);
+  outline-color: var(--accent-red);
+}
+
+/* Card heading */
+.card-text h3 {
+  margin-bottom:0.35rem;
+  font-size:1.7rem;
+  font-weight:600;
+}
+
+/* Card paragraph text */
+.card-text p {
+  font-size:1.2rem;
+  opacity:0.9;
+}
+
+/* Split section layout */
+.split-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: stretch;
+  background-color: var(--bg);
+}
+
+/* Text side of split section */
+.split-text {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: all 1.2s ease-out;
+  padding: 4rem 2rem;
+}
+
+/* Animation state for split text */
+.split-text.animate {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Split section heading */
+.split-text h2 {
+  font-family: var(--font-main);
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+}
+
+/* Unordered list styling */
+.custom-bullets {
+  list-style: none;
+  padding-left: 0;
+  padding-top: 1rem;
+}
+
+/* List item styling */
+.custom-bullets li {
+  position: relative;
+  padding-left: 1.8rem;
+  margin-bottom: 1.2rem;
+  font-size: 1.3rem;
+  line-height: 2;
+  color: var(--secondary);
+  font-family: var(--font-main);
+}
+
+/* Custom bullet point design */
+.custom-bullets li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.8em;
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: var(--accent-red);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--accent-red), 0 0 15px var(--accent-red), 0 0 25px var(--accent-red);
+}
+
+/* Image side of split section */
+.split-img {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: all 1.2s ease-out;
+}
+
+/* Animation state for split image */
+.split-img.animate {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Image scaling */
+.split-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  padding: 0;
+}
+
+/* Background image section container */
+.bg-image-section {
+  height: 85vh;
+  background-image: url('../media/folklore.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Overlay for background section */
+.bg-image-section::after{
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--dark-overlay);
+  z-index: 1;
+}
+
+/* Text content within background section */
+.bg-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--text);
+  max-width: 700px;
+  padding: 0 1rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1.2s ease-out;
+}
+
+/* Animation state for background text */
+.bg-text.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Heading inside background section */
+.bg-text h2 {
+  font-family: var(--font-main);
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+}
+
+/* Paragraph inside background section */
+.bg-text p {
+  font-family: var(--font-main);
+  font-size: 1.7rem;
+  margin-bottom: 2rem;
+  color: var(--secondary);
+}
+
+/* -----------------------------------------
+   RESPONSIVE MEDIA QUERIES
+-----------------------------------------*/
+
+/* Responsive styles for mobile devices */
+@media (max-width: 480px) {
+  .hero { min-height: 100vh; padding-top: 6.3rem; padding-bottom: 2rem; padding-left: 2rem; padding-right: 2rem;}
+  .hero h1 { font-size: 2rem; padding-top: 5rem;}
+  .hero h2 { font-size: 1.2rem; }
+  .hero button { font-size: 0.9rem; padding: 0.7rem 1.2rem; }
+  .section-title { font-size: 1.8rem; }
+  .section-subtitle { font-size: 1.1rem; }
+  .cards-grid { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .card-text h3 { font-size: 1.4rem; }
+  .card-text p { font-size: 1rem; }
+  .split-section { grid-template-columns: 1fr; }
+  .split-text, .split-img { transform: translateX(0); padding: 2rem 1rem; }
+  .split-text h2 { font-size: 1.8rem; }
+  .custom-bullets li { font-size: 1.1rem; }
+  .bg-text h2 { font-size: 1.8rem; }
+  .bg-text p { font-size: 1.3rem; }
+}
+
+/* Responsive styles for tablet devices */
+@media (min-width: 481px) and (max-width: 1024px) {
+  .hero h1 { font-size: 2.4rem; }
+  .hero h2 { font-size: 1.4rem; }
+  .hero button { font-size: 0.95rem; padding: 0.8rem 1.5rem; }
+  .section-title { font-size: 2rem; }
+  .section-subtitle { font-size: 1.2rem; }
+  .cards-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+  .card-text h3 { font-size: 1.5rem; }
+  .card-text p { font-size: 1.1rem; }
+  .split-section { grid-template-columns: 1fr 1fr; }
+  .split-text h2 { font-size: 2rem; }
+  .custom-bullets li { font-size: 1.2rem; }
+  .bg-text h2 { font-size: 2rem; }
+  .bg-text p { font-size: 1.5rem; }
+}
+
+/* Desktop specific grid layout */
+@media (min-width: 1025px) {
+  .cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .split-section { grid-template-columns: 1fr 1fr; }
+}
+
+/* Sticky header offset correction */
+:target { scroll-margin-top: 80px; }
+
+/* -----------------------------------------
+   PAGE 3 - LEGENDS
+-----------------------------------------*/
+
+/* Hero section for Legends page */
+.page3-hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Overlay for Legends hero */
+.page3-hero::after {
+  content:'';
+  position: absolute;
+  inset:0;
+  background: var(--dark-overlay);
+  z-index: 1;
+}
+
+/* Background video for Legends hero */
+.legend-hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: 100%;
+  z-index: 0;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  filter: brightness(0.50);
+}
+
+/* Ensure text sits above overlay in Legends hero */
+.page3-hero h1, .page3-hero h2, .page3-hero button {
+  position: relative;
+  z-index: 2;
+}
+
+/* Text styling for Legends hero */
+.legend-hero-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #eaeaea;
+}
+
+/* Heading for Legends hero */
+.page3-hero h1 {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  color: var(--gold);
+  animation: fadeInSlow 2s ease forwards;
+}
+
+/* Subheading for Legends hero */
+.page3-hero h2 {
+  font-family: var(--font-main);
+  color: var(--secondary);
+  margin-top: 1rem;
+  font-size: 1.35rem;
+  animation: fadeInSlow 2s ease forwards 1s;
+}
+
+/* Scroll down indicator for Legends page */
+.scroll-down {
+  position: absolute;
+  bottom: 4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: pointer;
+  text-decoration: none;
+  z-index:10;
+  align-self: center;
+}
+
+/* Arrow styling for scroll indicator */
+.scroll-down .arrow {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-left: 3px solid #fff;
+  border-bottom: 3px solid #fff;
+  transform: rotate(-45deg);
+}
+
+/* ----------------------------
+   SECTION 2: INTRO CARDS
+---------------------------- */
+
+/* Legends intro section */
+.legend-section-three {
+    padding: 5rem 0;
+    background-color: rgba(10, 10, 10, 0.85);
+    border-bottom: 1px solid rgba(255, 215, 0, 0.08); 
+    height: 90vh;
+}
+
+/* Container for Legends intro section */
+.legend-section-container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1350px;
+    padding: 0 2rem;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1.2s ease-out;
+}
+
+/* Animation state for Legends container */
+.legend-section-container.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Title for Legends intro section */
+.legend-section-title {
+    font-family: var(--font-display);
+    font-size: 2.4rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--gold);
+}
+
+/* Grid for Legends cards */
+.legend-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    gap: 1.5rem;
+}
+
+/* Responsive grid columns */
+@media (min-width: 768px) { .legend-cards-grid { grid-template-columns: repeat(2,1fr); } }
+@media (min-width: 1024px){ .legend-cards-grid { grid-template-columns: repeat(3,1fr); } }
+
+/* Legend card styling */
+.legend-story-card {
+    position: relative;
+    height: 23rem;
+    overflow: hidden;
+    border: 1px solid rgba(255, 215, 0, 0.12);
+    border-radius: 14px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    box-shadow: 0 8px 14px rgba(0, 0, 0, 0.2);
+    background: #0d0d0d;
+}
+
+/* Hover effects for Legend cards */
+.legend-story-card:hover {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.25);
+    transform: translateY(-4px);
+}
+
+/* Legend card background image container */
+.legend-card-bg {
+    position: absolute;
+    inset: 0;
+}
+
+/* Legend card image styling */
+.legend-card-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.85) grayscale(20%);
+    transition: transform 0.7s ease-out, filter 0.7s ease-out;
+}
+
+/* Legend card image zoom on hover */
+.legend-story-card:hover img {
+    transform: scale(1.05);
+    filter: brightness(0.95) grayscale(0%);
+}
+
+/* Legend card gradient overlay */
+.legend-card-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.25), rgba(0,0,0,0.5), rgba(0,0,0,0.85));
+    transition: background 0.7s ease-out;
+    z-index: 10;
+}
+
+/* Lighten gradient on hover */
+.legend-story-card:hover .legend-card-gradient {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.3), rgba(0,0,0,0.75));
+}
+
+/* Text area for Legend card */
+.legend-card-text {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 1.4rem;
+    z-index: 20;
+    color: var(--secondary);
+    font-family: var(--font-main);
+}
+
+/* Heading for Legend card */
+.legend-card-text h3 {
+    margin-bottom: 0.35rem;
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: var(--gold);
+}
+
+/* Special button styling for Legends section */
+.legend-section-three .button {
+  background: var(--gold);
+  color: var(--bg);
+  outline-color: var(--gold);
+}
+
+/* Hover effect for Legends button */
+.legend-section-three .button:hover {
+  background: transparent;
+  color: var(--gold);
+  box-shadow: 0 0 12px var(--gold);
+  outline-color: var(--gold);
+}
+
+/* ----------------------------
+   SECTION 3: LEGEND TABS
+---------------------------- */
+
+/* Tabs section container */
+.legends-tabs-section {
+  width: 100%;
+  padding: 4rem 2rem;
+  position: relative;
+  display: grid; 
+  grid-template-rows: auto 1fr;
+  gap: 2.5rem;
+  max-width: 1350px;
+  margin: 0 auto; 
+  margin-top: 4rem;
+}
+
+/* Tab navigation bar styling */
+.legend-tabs {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7), transparent);
+  padding: 0 2rem;
+  position: relative;
+  z-index: 10;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+/* Individual tab item styling */
+.legend-tab {
+  flex: 1;
+  text-align: center;
+  padding: 1rem 0;
+  cursor: pointer;
+  color: var(--secondary);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Active and hover states for tabs */
+.legend-tab.active,
+.legend-tab:hover {
+  color: var(--gold);
+}
+
+/* Sliding tab indicator */
+.legend-tabs-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 33.333%;
+  background: var(--gold);
+  box-shadow: 0 0 10px var(--gold);
+  transition: left 0.3s ease;
+}
+
+/* Content grid wrapper */
+.legend-grid {
+  margin-top: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+/* Hidden state for tab content */
+.legend-tab-content {
+  display: none;
+}
+
+/* Visible state for tab content */
+.legend-tab-content.active {
+  display: block;
+}
+
+/* Split layout for tab content */
+.legend-split {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Image styling within tab content */
+.legend-image {
+  height: 31.25rem;
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  border-radius: 12px;
+  padding: 0.5rem;
+  background: rgba(0,0,0,0.15);
+}
+
+/* Image scaling within container */
+.legend-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text area styling within tab content */
+.legend-text {
+  color: var(--text);
+  font-family: var(--font-main);
+  text-align: justify;
+}
+
+/* Heading for tab content */
+.legend-text h2 {
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+/* Quote styling within tab content */
+.legend-text .legend-quote {
+  font-style: italic;
+  color: var(--silver);
+  margin-bottom: 1rem;
+}
+
+/* Subheading for tab content */
+.legend-text h3 {
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Paragraph text within tab content */
+.legend-text p {
+  font-size: 1.3rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ----------------------------
+   RESPONSIVE MEDIA QUERIES
+---------------------------- */
+
+/* Responsive tab layout for tablet/small desktop */
+@media (max-width: 1024px) {
+  .legend-split { grid-template-columns: 1fr; justify-items: center; }
+  .legend-image { width: 80%; max-width: none; height: auto; }
+  .legend-text { width: 90%; }
+}
+
+/* Responsive tab layout for mobile devices */
+@media (max-width: 768px) {
+ .legend-section-three { height: auto; padding: 4rem 1.5rem; display: block; }
+ .legend-cards-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; width: 100%; margin-top: 2rem; }
+ .legend-story-card { width: 100%; height: 25rem; }
+ .legends-tabs-section { display: flex; flex-direction: row; gap: 2rem; padding-top: 3rem; padding-right: 1.5rem; padding-left: 1.5rem; }
+ .legend-tabs { flex-direction: column; align-items: stretch; gap: 0; padding: 0; background: transparent; border-bottom: none; }
+ .legend-tab { width: 100%; padding: 1rem; text-align: center; background: var(--glass-bg); border-bottom: 1px solid var(--glass-border); margin-bottom: 5px; }
+ .legend-tab.active { background: rgba(212, 175, 55, 0.15); color: var(--gold); border-left: 3px solid var(--gold); }
+ .legend-tabs-indicator { display: none; }
+ .legend-grid { display: block; }
+ .legend-split { display: flex; flex-direction: column; gap: 1.5rem; }
+ .legend-image { width: 100%; max-width: 100%; height: auto; aspect-ratio: 16/9; margin: 0 auto; object-fit: cover; }
+ .legend-text { width: 100%; text-align: left; }
+ .legend-text h2 { font-size: 1.8rem; text-align: center; }
+ .legend-text .legend-quote { text-align: center; display: block; font-size: 1.1rem; }
+}
+
+/* Responsive adjustments for small mobile */
+@media (max-width: 480px) {
+  .legend-image { width: 100%; }
+  .legend-text { width: 100%; }
+}
+
+/* -----------------------------------------
+   PAGE 4 - FORMS
+-----------------------------------------*/
+
+/* Contact card container */
+.contact-card {
+  max-width: 650px;
+  margin: 6rem auto;
+  background: rgba(255,255,255,0.03);
+  padding: 2.8rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 0 22px rgba(0,0,0,0.55);
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+
+/* Heading for contact card */
+.contact-card h2 {
+  font-family: var(--font-main);
+  font-size: 2.4rem;
+  margin-bottom: 0.4rem;
+  letter-spacing: 1px;
+}
+
+/* Subtitle for contact card */
+.contact-card p.subtitle {
+  font-family: var(--font-main);
+  color: var(--secondary);
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+}
+
+/* Form layout container */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  text-align: left;
+  margin-top: 1rem;
+}
+
+/* Row wrapper for form inputs */
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Flex sizing for form row items */
+.form-row div { flex: 1; }
+
+/* Labels for form inputs */
+.contact-form label {
+  font-family: var(--font-main);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+/* Styling for all form input types */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.9rem;
+  background: var(--glass-bg);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 6px;
+  color: white;
+  font-family: var(--font-sans);
+}
+
+/* Focus state for form inputs */
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent-red);
+  box-shadow: 0 0 8px rgba(230,61,62,0.5);
+  outline: none;
+}
+
+/* Send button styling */
+.send-btn {
+  width: 100%;
+  padding: 0.9rem;
+  margin-top: 0.4rem;
+  background: var(--peach);
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+}
+
+/* Hover state for send button */
+.send-btn:hover {
+  background: var(--accent-red);
+  color: white;
+  box-shadow: 0 0 12px var(--accent-red);
+}
+
+/* Footer note text */
+.bottom-note {
+  color: var(--secondary);
+  font-size: 0.85rem;
+  margin-top: 1.4rem;
+  opacity: 0.8;
+}
+
+/* Background section for forms page */
+.forms-hero {
+  height: 60vh;
+  background-image: url('../media/secrets.jpg'); 
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+/* Heading for form hero */
+.forms-hero h1 {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  opacity: 0;
+  animation: fadeInSlow 2s ease forwards, softGlow 2s ease forwards 2s;
+}
+
+/* Subheading for form hero */
+.forms-hero h2 {
+  font-family: var(--font-main);
+  margin-top: 1rem;
+  margin-bottom: 0.7rem;
+  font-size: 1.5rem;
+  color: var(--secondary);
+  opacity: 0;
+  animation: fadeInSlow 2s ease forwards 1.2s;
+}
+
+/* Responsive adjustment for forms on mobile */
+@media (max-width: 600px) {
+  .form-row { flex-direction: column; gap: 0; }
+  .form-row div { margin-bottom: 1.2rem; }
+}
+
+/* -----------------------------------------
+   PAGE 4 - FORMS
+-----------------------------------------*/
+
+/* Footer container */
+footer {
+  background-color: var(--bg);
+  text-align:center;
+  padding:2rem;
+  padding-top: 3rem;
+  font-size:0.9rem;
+  color: var(--secondary);
+  border-top:1px solid var(--silver);
+}
+
+/* -----------------------------------------
+   PAGE 4 - REFERENCES
+-----------------------------------------*/
+
+/* Reference page header container */
+.ref-heading {
+  position: relative;
+  height: 60vh;
+  background-image: url('../media/reference_bg.png');
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  place-items: center;  
+  place-content: center;
+  grid-template-columns: 1fr;    
+  gap: 1rem; 
+  text-align: center;
+  color: white;
+}
+
+/* Overlay for reference header */
+.ref-heading::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--dark-overlay);
+  z-index: 1;
+}
+
+/* Main container for references list */
+.references-section {
+  max-width: 800px;
+  margin: 4rem auto;
+  padding: 2rem;
+  position: relative;
+  display: grid;
+  gap: 1.7rem;
+}
+
+/* Title for reference page */
+.ref-title {
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  opacity: 0;
+  animation: fadeInSlow 2s ease forwards, softGlow 2s ease forwards 2s;
+  position: relative;
+  z-index: 2;
+}
+
+/* Subtitle for reference page */
+.ref-subtitle {
+  font-family: var(--font-main);
+  font-size: 1.5rem;
+  color: var(--secondary);
+  opacity: 0;
+  animation: fadeInSlow 2s ease forwards 1.2s;
+  position: relative;
+  z-index: 2;
+}
+
+/* Reset margins for reference headings */
+.ref-title, .ref-subtitle {
+  margin: 0;
+}
+
+/* Individual reference item styling */
+.reference-item {
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid rgba(200, 163, 78, 0.25);
+  color: #cccccc;
+  font-size: 1.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Bold text inside reference item */
+.reference-item b {
+  color: #ffffff;
+}
+
+/* Link styling inside reference item */
+.reference-item a {
+  color: var(--secondary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--secondary);
+}
+
+/* Hover effect for reference item */
+.reference-item:hover {
+  color: #ffffff;
+  border-bottom-color: rgba(200, 163, 78, 0.5);
+}
+
+/* Hover effect for link inside reference item */
+.reference-item:hover a {
+  color: #ffffff;
+}
+
+/* Back to top button styling */
+.back-top {
+  display: block;
+  text-align: center;
+  margin-top: 3rem;
+  text-decoration: none;
+  color: var(--peach);
+  font-size: 1.2rem;
+  transition: 0.3s;
+  justify-self: center;
+}
+
+/* Hover effect for back to top button */
+.back-top:hover {
+  letter-spacing: 1px;
+  color: var(--accent-red);
+}
