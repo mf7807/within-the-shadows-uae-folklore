@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -148,3 +149,155 @@
 
 </body>
 </html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Within the Shadows - UAE Folklore & Legends</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Main CSS -->
+  <link rel="stylesheet" type="text/css" href="assets/CSS/style.css">
+
+  <!-- Favicon icons for various devices -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/media/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/media/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/media/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="assets/media/favicon_io/site.webmanifest">
+</head>
+
+<body>
+
+  <!-- Background audio for immersive experience -->
+  <audio id="bgAudio" autoplay loop muted>
+    <source src="assets/media/background.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button id="audioToggle" class="audio-btn">&#128263;</button>
+
+<!-- =============================== -->
+<!-- NAVIGATION HEADER -->
+<!-- =============================== -->
+<header class="nav-header">
+  <div class="nav-container">
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+      <img src="assets/media/logo1.png" alt="Within the Shadows">
+    </a>
+
+    <!-- Desktop navigation links -->
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="page2.html">Haunted Places</a>
+      <a href="page3.html">Legends & Myths</a>
+      <a href="page4.html">Share Your Story</a>
+      <a href="references.html">Reference</a>
+    </nav>
+
+    <!-- Mobile menu toggle -->
+    <button class="nav-toggle">&#9776;</button>
+  </div>
+
+  <!-- Mobile dropdown menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="page2.html">Haunted Places</a>
+    <a href="page3.html">Legends & Myths</a>
+    <a href="page4.html">Share Your Story</a>
+    <a href="references.html">Reference</a>
+  </div>
+</header>
+
+<!-- =============================== -->
+<!-- REFERENCES HEADER SECTION -->
+<!-- =============================== -->
+<section class="ref-heading">
+  <h1 class="ref-title">References</h1>
+  <span class="fade-line"></span>
+  <h2 class="ref-subtitle">Documenting every source behind the stories.</h2>
+</section>
+
+<!-- =============================== -->
+<!-- REFERENCES LIST -->
+<!-- =============================== -->
+<section class="references-section" id="top">
+
+  <!-- Reference Item Template -->
+  <div class="reference-item">
+    <b>[1]</b> Becki. (2024, February 6). Visiting Al Jazirat Al Hamra – the ghost town of Ras al Khaimah. Borders of Adventure. 
+    <a href="https://www.bordersofadventure.com/ras-al-khaimah-ghost-town-uae/" target="_blank">https://www.bordersofadventure.com/ras-al-khaimah-ghost-town-uae/</a>
+  </div>
+
+  <div class="reference-item">
+    <b>[2]</b> Ras Al Khaimah Tourism Development Authority. (2022, August 18). Al Qassimi Palace. Visit Ras Al Khaimah. 
+    <a href="https://visitrasalkhaimah.com/discover/attractions/al-qassimi-palace/" target="_blank">https://visitrasalkhaimah.com/discover/attractions/al-qassimi-palace/</a>
+  </div>
+
+  <div class="reference-item">
+    <b>[3]</b> Ras Al Khaimah Haunted House | 360 Adventures | travel and tour in UAE. (n.d.). 
+    <a href="https://360adventures.ae/explorer/ras-al-khaimah-the-haunted-house/" target="_blank">https://360adventures.ae/explorer/ras-al-khaimah-the-haunted-house</a>
+  </div>
+
+  <div class="reference-item">
+    <b>[4]</b> Frater, J., & Frater, J. (2019, June 23). 10 creepy urban legends from the UAE. Listverse. 
+    <a href="https://listverse.com/2017/08/15/10-creepy-urban-legends-from-the-uae/" target="_blank">https://listverse.com/2017/08/15/10-creepy-urban-legends-from-the-uae/</a>
+  </div>
+
+  <div class="reference-item">
+    <b>[5]</b> Folklore Hub. (n.d.). 
+    <a href="https://www.mythsandlores.com/stories/36" target="_blank">https://www.mythsandlores.com/stories/36</a>
+  </div>
+
+  <div class="reference-item">
+    <b>[6]</b> Hoath, N. (2015, December 4). Of jinns, fairytales and folklore. Khaleej Times. 
+    <a href="https://www.khaleejtimes.com/uae/of-jinns-fairytales-and-folklore" target="_blank">https://www.khaleejtimes.com/uae/of-jinns-fairytales-and-folklore</a>
+  </div>
+
+  <!-- Back to Top Link -->
+  <a href="#top" class="back-top">&#x2191 Back to Top</a>
+
+</section>
+
+<!-- =============================== -->
+<!-- FOOTER -->
+<!-- =============================== -->
+<footer>
+  © 2025 Within the Shadows — UAE Folklore & Legends.
+</footer>
+
+<!-- =============================== -->
+<!-- MOBILE MENU SCRIPT -->
+<!-- =============================== -->
+<script>
+    // Set background audio volume
+    const audio = document.getElementById('bgAudio');
+    audio.volume = 0.007; 
+
+    // Background audio toggle
+    const audioBtn = document.getElementById("audioToggle");
+    audioBtn.addEventListener("click", () => {
+    if (audio.muted) {
+    	audio.muted = false;
+    	audioBtn.innerHTML = "&#128266;";
+    } else {
+    	audio.muted = true;
+    	audioBtn.innerHTML = "&#128263;";
+    }
+    });
+
+  const toggle = document.querySelector('.nav-toggle');
+  const menu = document.getElementById("mobileMenu");
+
+  // Toggle mobile menu visibility
+  toggle.addEventListener("click", () => {
+    menu.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>
+>>>>>>> f8e1c0e2576278bbbbfac2dc726bc7623b400430

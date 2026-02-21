@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -179,4 +180,187 @@
   </script>
 
 </body>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Within the Shadows - UAE Folklore & Legends</title>
+
+  <!-- Google Fonts for headings and body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- External CSS file for styling -->
+  <link rel="stylesheet" type="text/css" href="assets/CSS/style.css">
+
+  <!-- Favicon icons for different devices -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/media/favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/media/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/media/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="assets/media/favicon_io/site.webmanifest">
+
+</head>
+
+<body>
+  <!-- Background audio for immersive experience -->
+  <audio id="bgAudio" autoplay loop muted>
+    <source src="assets/media/background.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button id="audioToggle" class="audio-btn">&#128263;</button>
+
+  <!-- Header section containing logo and navigation menu -->
+  <header class="nav-header">
+    <div class="nav-container">
+      <!-- Logo linking back to homepage -->
+      <a href="index.html" class="logo">
+        <img src="assets/media/logo1.png" alt="Within the Shadows">
+      </a>
+
+      <!-- Desktop navigation links -->
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="page2.html">Haunted Places</a>
+        <a href="page3.html">Legends & Myths</a>
+        <a href="page4.html">Share Your Story</a>
+        <a href="references.html">Reference</a>
+      </nav>
+
+      <!-- Mobile menu toggle button -->
+      <button class="nav-toggle">&#9776;</button>
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="page2.html">Haunted Places</a>
+      <a href="page3.html">Legends & Myths</a>
+      <a href="page4.html">Share Your Story</a>
+      <a href="references.html">Reference</a>
+    </div>
+  </header>
+
+  <!-- Hero section with main heading, subheading, and call-to-action button -->
+  <section class="hero">
+    <h1>Every shadow has a story</h1>
+    <span class="fade-line"></span>
+    <h2>Unveiling forgotten Emirati folklore, haunted places, and timeless desert legends</h2>
+    <a href="#cards-section" class="button">Explore the Hidden</a>
+  </section>
+
+  <!-- Cards section showcasing different stories and legends -->
+  <section class="section-three" id="cards-section">
+    <div class="section-container">
+
+      <!-- Section title and subtitle -->
+      <h2 class="section-title">Stories That Shape the Desert</h2>
+      <p class="section-subtitle">
+        Choose your path through UAE’s abandoned places and timeless legends.
+      </p>
+
+      <!-- Grid layout for story cards -->
+      <div class="cards-grid">
+
+        <!-- Story card 1: Abandoned places and ruins -->
+        <div class="story-card">
+          <div class="card-bg">
+            <div class="card-gradient"></div>
+            <img src="assets/media/haunted.png" alt="Haunted UAE Place">
+          </div>
+          <div class="card-text">
+            <h3>Echoes of the Past</h3>
+            <p>Ruins, abandoned villages, and sites where stories refuse to fade.</p>
+            <a href="page2.html" class="button">Enter the Ruins</a>
+          </div>
+        </div>
+
+        <!-- Story card 2: Myths, spirits, and folklore -->
+        <div class="story-card">
+          <div class="card-bg">
+            <div class="card-gradient"></div>
+            <img src="assets/media/legends.png" alt="Another Place">
+          </div>
+          <div class="card-text">
+            <h3>Tales Beyond Time</h3>
+            <p>Spirits, creatures, and legends carried through generations.</p>
+            <a href="page3.html" class="button">Uncover the myths</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Split section: text explanation + illustrative image -->
+  <section class="split-section">
+    <div class="split-text">
+      <h2>Why These Stories Matter</h2>
+      <ul class="custom-bullets">
+        <li><b>Preserving Emirati folklore through documented stories and digital storytelling.</b></li>
+        <li><b>Exploring how myths shaped cultural identity across centuries.</b></li>
+        <li><b>Offering a modern archive for students, researchers, and curious minds.</b></li>
+      </ul>
+    </div>
+    <div class="split-img">
+      <img src="assets/media/preserving.png" alt="Emirati folklore archive">
+    </div>
+  </section>
+
+  <!-- Call-to-action section inviting users to submit stories -->
+  <section class="bg-image-section">
+    <div class="bg-text">
+      <h2>Share a Legend</h2>
+      <p><b>Have a family story, local myth, or haunted tale from your town?</b></p>
+      <a href="page4.html" class="button">Submit a Story</a>
+    </div>
+  </section>
+
+  <!-- Footer section with copyright -->
+  <footer>
+    © 2025 Within the Shadows — UAE Folklore & Legends.
+  </footer>
+
+  <!-- JavaScript functionality -->
+  <script>
+    // Set background audio volume
+    const audio = document.getElementById('bgAudio');
+    audio.volume = 0.007; 
+
+    // Background audio toggle
+    const audioBtn = document.getElementById("audioToggle");
+    audioBtn.addEventListener("click", () => {
+    if (audio.muted) {
+    	audio.muted = false;
+    	audioBtn.innerHTML = "&#128266;";
+    } else {
+    	audio.muted = true;
+    	audioBtn.innerHTML = "&#128263;";
+    }
+    });
+
+    // Toggle mobile menu visibility
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById("mobileMenu");
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("active");
+    });
+
+    // Animate elements on scroll into view
+    document.addEventListener("DOMContentLoaded", () => {
+      const elements = document.querySelectorAll('.split-text, .split-img, .bg-text, .section-container');
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate');
+          }
+        });
+      }, { threshold: 0.3 });
+
+      elements.forEach(el => observer.observe(el));
+    });
+  </script>
+
+</body>
+>>>>>>> f8e1c0e2576278bbbbfac2dc726bc7623b400430
 </html>
